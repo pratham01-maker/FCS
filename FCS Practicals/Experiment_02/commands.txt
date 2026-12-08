@@ -1,0 +1,25 @@
+EXPERIMENT 2: Execution of program, Time stamping and Makefile
+==============================================================
+
+
+Source code: hello.c
+#include <stdio.h>
+int main(void) {
+printf("Hello, FCS\n");
+    return 0;
+}
+
+Makefile (recipe lines begin with a tab):
+hello: hello.c
+	gcc -Wall hello.c -o hello
+.PHONY: run clean
+run: hello
+	./hello
+clean:
+	rm -f hello
+
+Command syntax / procedure:
+gcc -Wall -Wextra -std=c11 hello.c -o hello; ./hello; echo $?
+
+Command syntax / procedure:
+stat hello.c; touch -a -t 202612011200 hello.c; touch -m -t 202612011201 hello.c; make; make -n run; make run

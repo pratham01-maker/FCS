@@ -1,0 +1,20 @@
+EXPERIMENT 5: Process management using system calls
+===================================================
+
+1.  Process creation using fork()
+A process is a running program with a process ID. fork creates a child process. It returns zero in the child, the child PID in the parent and -1 on failure. Parent and child have separate address spaces.
+Parent and child have separate address spaces.
+2.  Executing a new program using exec()
+The exec family replaces the current process image. execlp searches PATH. On success it does not return. The child can execute a command while the parent continues or waits.
+The child can execute a command while the parent continues or waits.
+3.  Waiting for a child process
+wait and waitpid collect the termination status of a child. A terminated child whose status has not been collected is called a zombie. WIFEXITED and WEXITSTATUS inspect normal termination.
+WIFEXITED and WEXITSTATUS inspect normal termination.
+4.  Process lifecycle and inspection
+Processes can be running, sleeping, stopped or terminated. ps -ef lists processes; ps -o selects fields. A background job returns control to the shell. wait waits for a shell child.
+Process identifiers
+PID identifies a process and PPID identifies its parent. A sleeping process waits for an event. A zombie has terminated but its parent has not collected its status.
+Checking process termination
+Use the source filename from the preceding procedure in place of process.c if different. fork returns zero in the child, a positive child PID in the parent and -1 on failure. A successful exec replaces the process image and does not return. wait collects a child status.
+Process execution
+fork returns zero in the child and the child process identifier in the parent; a negative return indicates failure. exec replaces the current process image and returns only on failure. wait allows a parent to collect a terminated child.

@@ -1,0 +1,9 @@
+EXPERIMENT 10: Cloud computing and service models
+=================================================
+
+
+Command syntax / procedure:
+IaaS: virtual server; PaaS: managed application runtime; SaaS: hosted email
+
+Command syntax / procedure:
+Public cloud; private cloud; hybrid cloud; community cloud

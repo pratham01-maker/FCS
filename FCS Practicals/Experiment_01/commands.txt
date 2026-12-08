@@ -1,0 +1,9 @@
+EXPERIMENT 1: Basic Linux Commands
+==================================
+
+
+Command syntax / procedure:
+cat /etc/os-release; uname -r; df -h; lsblk
+
+Command syntax / procedure:
+ls -lah; whereisgcc; whatis ls; cp -iv notes.txt copy.txt; mv -i copy.txt renamed.txt; rm -i renamed.txt

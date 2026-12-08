@@ -1,0 +1,9 @@
+EXPERIMENT 3: Directory-oriented commands
+=========================================
+
+
+Command syntax / procedure:
+mkdir -p ~/FCS_Practical/tree/child; cd ~/FCS_Practical/tree; pwd; cd child; cd ..; cd -
+
+Command syntax / procedure:
+cd ~/FCS_Practical/tree; mkdir -p empty/sub; rmdir -p empty/sub; ls -la
